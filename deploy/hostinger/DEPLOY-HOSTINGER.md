@@ -7,7 +7,7 @@ Needs a Hostinger plan with **Node.js Web Apps** (Business, Cloud or VPS). Plain
 2. Build settings (usually auto-detected as Next.js):
    - Node version: **20** or **22**
    - Install: `npm install`
-   - Build: `npm run build`
+   - Build: `npm run build` (the zip's script runs `next build --webpack`)
    - Start: `npm start`
 3. **Environment variables**: add everything from `.env.example` with real values
    (Supabase keys: Supabase dashboard > Project Settings > API). Set them **before** you click Deploy.
