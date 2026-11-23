@@ -14,7 +14,7 @@ node -e '
 const p = require(process.argv[1] + "/package.json");
 const keep = ["@tailwindcss/postcss","@types/node","@types/nodemailer","@types/react","@types/react-dom","tailwindcss","typescript"];
 p.devDependencies = Object.fromEntries(Object.entries(p.devDependencies).filter(([k]) => keep.includes(k)));
-// Webpack, not Turbopack: Turbopack runs PostCSS in a child Node process that Hostinger's shared hosting kills.
+// Webpack, not Turbopack: Turbopack runs PostCSS in a child Node process that Hostinger shared hosting kills.
 p.scripts = { dev: "next dev", build: "next build --webpack", start: "next start" };
 require("fs").writeFileSync(process.argv[2] + "/package.json", JSON.stringify(p, null, 2) + "\n");
 ' "$ROOT" "$STAGE"
